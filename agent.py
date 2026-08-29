@@ -1,4 +1,4 @@
-"""A minimal Pydantic AI agent: read/list/copy/rename files."""
+"""A minimal AI agent: read/list/copy/rename files."""
 
 from typing import Any
 
