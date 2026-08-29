@@ -1,4 +1,4 @@
-"""First AI agent：read/list/copy/"""
+"""A minimal Pydantic AI agent: read/list/copy/rename files."""
 
 from typing import Any
 
