@@ -1,4 +1,4 @@
-"""最简单的 Pydantic AI agent：读取/列出/复制/改名文件。"""
+"""最简单的 Pydantic AI agent：read/list/copy/"""
 
 from typing import Any
 
@@ -12,7 +12,7 @@ agent = Agent(
     tools=[tools.read_file, tools.list_files, tools.copy_file],
 )
 
-EXIT_COMMANDS = {"exit", "quit", "退出", "q"}
+EXIT_COMMANDS = {"exit", "quit", "q"}
 
 
 def main() -> None:
