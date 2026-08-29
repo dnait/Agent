@@ -1,4 +1,4 @@
-"""最简单的 Pydantic AI agent：read/list/copy/"""
+"""First AI agent：read/list/copy/"""
 
 from typing import Any
 
